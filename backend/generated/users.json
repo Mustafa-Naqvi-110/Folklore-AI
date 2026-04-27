@@ -1,0 +1,32 @@
+{
+  "editor": {
+    "created_at": "2026-03-26T00:49:03.271604+00:00",
+    "password_hash": "pbkdf2_sha256$310000$NLmrf5PDTrXsiCiJ5smmeg$AUxug6ATUnw92_EtIDRO4e5w8rCuDxEK7thAGPC3euE",
+    "role": "editor"
+  },
+  "folklore": {
+    "created_at": "2026-03-26T00:49:04.967861+00:00",
+    "password_hash": "pbkdf2_sha256$310000$UkGB9mGVgDynQx_tBFJq2Q$c5uF50C1UlSddm4ECYg6Awdv55XS3ZGe_g_4a95wnLY",
+    "role": "admin"
+  },
+  "mustafa": {
+    "created_at": "2026-03-26T01:04:33.163790+00:00",
+    "password_hash": "pbkdf2_sha256$310000$mQ8ZXKqHWzkZWyNSmrxHmw$OA1FruZvpojpbP2kUv32I8skzUxIyAcW2PkXgUdymfw",
+    "role": "editor"
+  },
+  "naqvi": {
+    "created_at": "2026-03-26T03:54:57.116184+00:00",
+    "password_hash": "pbkdf2_sha256$310000$Q18s9Cti3-XkHdBnkR4bxw$1oGcIgUBgLv2cdJvuVqqLwu3Sxk8n1NFF4Y1PsIUYpM",
+    "role": "editor"
+  },
+  "naqvi110": {
+    "created_at": "2026-04-21T20:54:10.647804+00:00",
+    "password_hash": "pbkdf2_sha256$310000$im5QQqzMfBtGImgeO-j0RA$QafZ5zfzzFupjos6Jfg0Zi6YhJEJBz3830s_AE9lpSc",
+    "role": "editor"
+  },
+  "viewer": {
+    "created_at": "2026-03-26T00:49:03.880623+00:00",
+    "password_hash": "pbkdf2_sha256$310000$qfLKaRVrv376Dz6YleBklA$1pDTU8dMMpmbg0oqeszQGhAmaNOf4JG9KPm6aE2T5Y0",
+    "role": "viewer"
+  }
+}

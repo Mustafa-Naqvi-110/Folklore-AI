@@ -1,0 +1,17 @@
+{
+  "editor": {
+    "created_at": "2026-03-26T01:17:50.457928+00:00",
+    "password_hash": "pbkdf2_sha256$310000$bZ6M-HqNxMbkC_fDK5R2Ew$mEKanZVOyuMHFB25i9Vg41T15PFkt29-7FTEoE9IgQQ",
+    "role": "editor"
+  },
+  "folklore": {
+    "created_at": "2026-03-26T01:17:51.781167+00:00",
+    "password_hash": "pbkdf2_sha256$310000$aXyLoiT_z8aRenie7c5McA$t3MuO0sJaqvbpCtWYxOMipIZFx1GfIArE0kCz-ofmks",
+    "role": "admin"
+  },
+  "viewer": {
+    "created_at": "2026-03-26T01:17:50.880112+00:00",
+    "password_hash": "pbkdf2_sha256$310000$HhkZDSnpcn1fwZ6x4jvC1Q$GfwvB1XtP59VWI42Q32x1nyyH3-VGnYE0bpK32Van74",
+    "role": "viewer"
+  }
+}
